@@ -18,6 +18,7 @@ TaskFlow aims to simplify project organisation through a centralised workspace w
 - Task categorisation
 - Team collaboration
 - Project activity monitoring
+- Task categories by priority and project type.
 
 ## Project Goals
 
